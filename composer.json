@@ -1,0 +1,42 @@
+{
+    "name": "psc-acme/client-catalog",
+    "description": "Package client-catalog for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ClientCatalog\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "doctrine/dbal": "^4.0",
+        "symfony/string": "^7.0",
+        "symfony/messenger": "^7.0",
+        "firebase/php-jwt": "^6.0",
+        "psr/http-message": "^2.0",
+        "symfony/routing": "^7.0"
+    },
+    "require-dev": {
+        "vimeo/psalm": "^5.0",
+        "phpstan/phpstan": "^1.0",
+        "mockery/mockery": "^1.6"
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
